@@ -1,0 +1,30 @@
+Brand,Version,Duration (hr),AC Power (kW),Energy Available (kWh),Rountrip Efficiency,Dimension (W x D x H) (mm),Weight (kg),AC Voltage,DC Voltage,Temp Range (C),Inverters (kVA),Auxilarry Power (kW),C-Rate,Comm Protocol
+Tesla Megapack,Light,2,1005.5,2011,87,7125 x 1600 x 2516,19700,400-480,-,–30°C to 50°C,<1573,20,1.5,Modbus TCP / DNP3 / Rest API
+Tesla Megapack,Standard,2,1257,2514,87,7125 x 1600 x 2516,25400,400-480,-,–30°C to 50°C,<1573,25,1.5,Modbus TCP / DNP3 / Rest API
+Tesla Megapack,Light,4,522,2088,90.5,7125 x 1600 x 2516,19700,400-480,-,–30°C to 50°C,<929.5,21,1.5,Modbus TCP / DNP3 / Rest API
+Tesla Megapack,Standard,4,739.5,2958,90.5,7125 x 1600 x 2516,25400,400-480,-,–30°C to 50°C,<929.5 ,30,1.5,Modbus TCP / DNP3 / Rest API
+Powin,STACK750,2,369.5,739,93,2443 x 1572 x 3282,9074,480,1210 - 1491,–30°C to 50°C,>750,5.6,1.8,Modbus TCP (MESA/Sunspec) / REST API
+Powin,STACK750,3,247.5,742.5,94,2443 x 1572 x 3282,9074,480,1210 - 1491,–30°C to 50°C,>750,5.5,1.8,Modbus TCP (MESA/Sunspec) / REST API
+Powin,STACK750,4,186.5,746,95,2443 x 1572 x 3282,9074,480,1210 - 1491,–30°C to 50°C,>750,5.4,1.8,Modbus TCP (MESA/Sunspec) / REST API
+Honeywell,-,4,1050,4900,98,6096 x 2440 x 2006,32660,380-690,-,–30°C to 50°C,-,50,1,Modbus RTU / Modbus TCP / DNP3
+Fluence,Sunstack,4,2000,8000,-,2549 x 2578 x 2257,8550,-,1500,–30°C to 45°C,-,80,1-3,Modbus TCP / DNP3
+Fluence,GridStack,4,2000,8000,-,2549 x 2578 x 2257,8550,-,-,–30°C to 45°C,-,80,1-4,Modbus TCP / DNP3
+ABB,Max-TP,1,2100,2100,-,6000 x 2100 x 2775,-,-,-,–20°C to 50°C,-,21,1,Modbus / Ethernet
+ABB,Max-TPP,1,4200,4200,-,6000 x 2100 x 2775,-,-,-,–20°C to 50°C,-,42,1,Modbus / Ethernet
+ABB,Max-STP,1,2100,2100,-,6800 x 2100 x 2775,-,-,-,–20°C to 50°C,-,21,1,Modbus / Ethernet
+ABB,max-STPP,1,4200,4200,-,12000 x 2300 x 2775,-,-,-,–20°C to 50°C,-,42,0.5,Modbus / Ethernet
+SolBank,S1K51K3A01,2,1375,2750,92,6058 x 2438 x 2896,29800,480,1324.8,–30°C to 55°C,-,37.5,1,Modbus TCP / Modbus RTU / CAN 2.0
+SolBank,S1K5650A01,4,700,2800,94,6058 x 2438 x 2896,29800,480,1324.8,–30°C to 55°C,-,25,1,Modbus TCP / Modbus RTU / CAN 2.0
+LG Chem,M48218P5B,>1,6800,-,-,12192 x 2500 x 2896 ,60000,-,1000,–20°C to 50°C,,,0.5,"CAN2.0B, Modbus TCP/IP"
+LG Chem,M48128P6B,<1,4000,-,-,12192 x 2500 x 2896 ,50000,-,1000,–20°C to 50°C,,,0.5,"CAN2.0B, Modbus TCP/IP"
+Samsung SDI,E3-R256,2,130,256,-,876 x 711 x 2750,1929,-,1444,,,,,
+Samsung SDI,M3-R130,1,130,130,-,438 x 711 x 3082,1001,-,1461,,,,,
+Samsung SDI,P3-R101,0.5,130,78,-,438 x 711 x 3082,965,-,1443,,,,,
+General Electric,RSU-4000,-,1300,4184,-,6058 x 2438 x 2890,-,-,1300,,,,,
+SmartGrid,SG10 AC 200-500,2,250,500,97,2991 x 2438 x 2591,9000,-,-,,,,,
+SmartGrid,SG20 AC 500-1000,2,500,1000,97,6058 x 2591 x 2438,17000,-,-,,,,,
+Gamesa Electric,PVS 4400 AEP,-,4412,-,-,11800 x 2100 x 2600,19000,-,-,,,,,
+Gamesa Electric,PVS 4700 UEP,-,4709,-,-,11800 x 2100 x 2600,19500,-,-,,,,,
+Gamesa Electric,PVS 2600,-,2600,-,-,6058 x 2438 x 2896,12500,-,-,,,,,
+Sungrow,ST2236UX,-,-,2236,-,9340 x 1730 x 2520 ,26000,-,1500,,,,,
+Sungrow,ST2752UX,-,-,2752,-,9340 x 1730 x 2520 ,26000,-,1500,,,,,
